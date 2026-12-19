@@ -10,6 +10,7 @@
     <PackageIconUrl>https://thargelion.net/assets/component-communication.png</PackageIconUrl>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
     <PackageProjectUrl>https://github.com/Tharga/Communication</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <IncludeSymbols>true</IncludeSymbols>
     <!-- Without this, pack emits the legacy .symbols.nupkg, whose name still ends
